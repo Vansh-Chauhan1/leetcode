@@ -68,6 +68,7 @@ Solutions in this repository are recorded with [LeetHub v2](https://github.com/a
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0229-majority-element-ii) |
 ## Hash Table
@@ -82,6 +83,7 @@ Solutions in this repository are recorded with [LeetHub v2](https://github.com/a
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0229-majority-element-ii) |
 ## Counting
@@ -94,4 +96,8 @@ Solutions in this repository are recorded with [LeetHub v2](https://github.com/a
 | ------- |
 | [0169-majority-element](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/Vansh-Chauhan1/leetcode/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
